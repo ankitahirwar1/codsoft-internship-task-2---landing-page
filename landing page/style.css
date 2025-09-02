@@ -1,0 +1,73 @@
+     body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    nav{
+        background-color: rgba(1, 5, 8, 0.51);
+ 
+       
+    }
+
+    .hero {
+      background: linear-gradient(to right, #0a1b2a, #00f2fe);
+      color: white;
+      padding: 100px 0;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    .feature-icon {
+      font-size: 3rem;
+      color: #00c6ff;
+    }
+
+    .cta-section {
+      background-color: #cdb046;
+      padding: 60px 0;
+    }
+     .login-container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .login-box {
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .login-box h2 {
+      margin-bottom: 20px;
+      text-align: center;
+      color: #1f7de2;
+    }
+
+    .form-control:focus {
+      box-shadow: none;
+      border-color: #1f7de2;
+    }
+
+    .btn-primary {
+      background-color: #1f7de2;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background-color: #0fbdc8;
+    }
+
+    .text-center a {
+      color: #1f7de2;
+      text-decoration: none;
+    }
+
+    .text-center a:hover {
+      text-decoration: underline;
+    }
